@@ -5,6 +5,7 @@ const PORT = 3000;
 const subredditData = require('./data.json');
 
 app.use(express.static(path.join(__dirname, 'public')))
+
 app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'ejs');
 
